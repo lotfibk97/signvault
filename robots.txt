@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lotfibk97.github.io/signvault/sitemap.xml
