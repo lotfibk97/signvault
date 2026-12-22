@@ -15,7 +15,7 @@
 .socials{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
 .socials a{padding:9px 16px;border-radius:10px;border:1px solid rgba(127,127,127,.35);text-decoration:none;font-weight:600;font-size:.93rem}
 </style></head>
-<body><header><img src="icon.png" alt="SignVault icon"><h1>SignVault</h1><p>Scan, sign &amp; store — privately</p>
+<body><header><img src="icon.png" alt="SignVault icon"><h1>SignVault</h1><p>Scan, sign &amp; store, privately</p>
 <nav><a href="index.html">Home</a><a href="waitlist.html">Waitlist</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav></header><main>
 <div class="card">
 <h2>Sign PDFs without uploading them</h2>
@@ -23,11 +23,9 @@
 <div class="cta">
 <p class="cta-title">Join the waitlist</p>
 <p class="muted">One email when SignVault launches. Nothing else, ever.</p>
-<form class="wl-form" action="https://formsubmit.co/thesolodev97@gmail.com" method="POST">
-<input type="hidden" name="_subject" value="SignVault waitlist signup">
-<input type="hidden" name="_captcha" value="false">
-<input type="hidden" name="_next" value="https://lotfibk97.github.io/signvault/waitlist.html?joined=1">
+<form class="wl-form" action="https://script.google.com/macros/s/AKfycbyxVxPdP8X-01yRVAVSXvyYaFSumiRryrW8PIzl9UJ6EmapGys6qxiRTEYcf_G-rW8EYw/exec" method="POST">
 <input type="email" name="email" placeholder="your@email.com" required>
+<input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
 <button type="submit">Join waitlist</button>
 </form>
 <p class="muted">We only use your email to tell you when SignVault is out.</p>
@@ -51,9 +49,17 @@
 </div>
 </main><footer>© 2026 SignVault · <a href="privacy.html">Privacy</a> · <a href="support.html">Support</a></footer>
 <script>
-if (location.search.indexOf('joined=1') !== -1) {
-  var c = document.querySelector('.cta');
-  c.innerHTML = '<p class="cta-title">You are on the list</p><p>Thanks! We will email you when SignVault launches.</p>';
+function joined() {
+  document.querySelector('.cta').innerHTML = '<p class="cta-title">You are on the list</p><p>Thanks! We will email you when SignVault launches.</p>';
 }
+if (location.search.indexOf('joined=1') !== -1) joined();
+var f = document.querySelector('.wl-form');
+f.addEventListener('submit', function (e) {
+  e.preventDefault();
+  var b = f.querySelector('button'); b.disabled = true; b.textContent = 'Joining...';
+  var d = new URLSearchParams(new FormData(f));
+  d.append('page', location.pathname); d.append('lang', document.documentElement.lang || 'en');
+  fetch(f.action, { method: 'POST', mode: 'no-cors', body: d }).then(joined, function () { f.submit(); });
+});
 </script>
 </body></html>
