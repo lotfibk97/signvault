@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>قائمة انتظار SignVault: وقّع ملفات PDF على الآيفون دون رفعها</title>
+<meta name="description" content="وقّع ملفات PDF على الآيفون دون رفعها إلى أي مكان. خصوصية تامة ويعمل بدون إنترنت. سجّل لتصلك رسالة عند الإطلاق."><link rel="stylesheet" href="../style.css"><link rel="icon" href="../icon.png">
+<style>
+.feat{display:grid;gap:14px;margin:18px 0 0}
+.feat .item{display:flex;gap:14px;align-items:flex-start}
+.feat .ico{font-size:24px;line-height:1.2;flex:0 0 auto}
+.feat .item h3{margin:0 0 2px;font-size:1.02rem}
+.feat .item p{margin:0;color:var(--muted);font-size:.95rem}
+.wl-form{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 6px}
+.wl-form input[type=email]{flex:1;min-width:220px;padding:12px 14px;font-size:1rem;border:1px solid rgba(127,127,127,.4);border-radius:10px;background:transparent;color:inherit}
+.wl-form button{padding:12px 24px;font-size:1rem;font-weight:700;border:0;border-radius:10px;background:var(--gold);color:#1e2963;cursor:pointer}
+.wl-form button:hover{filter:brightness(1.05)}
+.socials{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.socials a{padding:9px 16px;border-radius:10px;border:1px solid rgba(127,127,127,.35);text-decoration:none;font-weight:600;font-size:.93rem}
+</style></head>
+<body><header><img src="../icon.png" alt="SignVault icon"><h1>SignVault</h1><p>امسح ووقّع واحفظ، بخصوصية</p>
+<nav><a href="../index.html">الرئيسية</a><a href="index.html">الأدلة</a><a href="waitlist.html">قائمة الانتظار</a><a href="../privacy.html">الخصوصية</a><a href="../support.html">الدعم</a></nav></header><main>
+<div class="card">
+<h2>وقّع ملفاتك دون رفعها إلى الإنترنت</h2>
+<p>SignVault تطبيق للمستندات على الآيفون يضع خصوصيتك أولًا (ونسخة أندرويد قادمة). وقّع وامسح واحفظ مستنداتك على جهازك فقط. بدون حساب، بدون سحابة، بدون رفع.</p>
+<div class="cta">
+<p class="cta-title">انضم إلى قائمة الانتظار</p>
+<p class="muted">رسالة واحدة فقط عند إطلاق SignVault، ولا شيء غيرها.</p>
+<form class="wl-form" action="https://script.google.com/macros/s/AKfycbyxVxPdP8X-01yRVAVSXvyYaFSumiRryrW8PIzl9UJ6EmapGys6qxiRTEYcf_G-rW8EYw/exec" method="POST">
+<input type="email" name="email" placeholder="your@email.com" dir="ltr" required>
+<input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+<button type="submit">سجّلني</button>
+</form>
+<p class="muted">نستخدم بريدك فقط لإبلاغك عند صدور SignVault.</p>
+</div>
+<div class="feat">
+<div class="item"><div class="ico">✈️</div><div><h3>يعمل في وضع الطيران</h3><p>وقّع مستنداتك بدون إنترنت. ما دام يعمل بدون اتصال، فبياناتك لم تُرفع أبدًا.</p></div></div>
+<div class="item"><div class="ico">🔒</div><div><h3>خزنة مشفّرة</h3><p>مستنداتك الموقّعة تبقى في خزنة مشفّرة على جهازك، مقفلة ببصمة الوجه، ولا تُزامن مع أي سحابة.</p></div></div>
+<div class="item"><div class="ico">📱</div><div><h3>نسخة احتياطية مشفّرة</h3><p>اصنع بنفسك نسخة احتياطية محمية بكلمة مرور وانقلها بين أجهزتك كما تريد.</p></div></div>
+<div class="item"><div class="ico">🌍</div><div><h3>بالعربية والفرنسية</h3><p>التطبيق مترجم بالكامل إلى العربية والفرنسية، ومصمم للمقيمين والمغتربين.</p></div></div>
+</div>
+</div>
+<div class="card">
+<h2>تابع بناء التطبيق</h2>
+<p class="muted">يبنيه مطوّر واحد أمام الجميع.</p>
+<div class="socials">
+<a href="https://x.com/the_solo_dev" target="_blank" rel="noopener">𝕏 @the_solo_dev</a>
+<a href="https://www.tiktok.com/@the_solodev" target="_blank" rel="noopener">TikTok @the_solodev</a>
+<a href="https://www.instagram.com/thesolodev97/" target="_blank" rel="noopener">Instagram @thesolodev97</a>
+<a href="https://www.youtube.com/@the_solodev" target="_blank" rel="noopener">YouTube @the_solodev</a>
+</div>
+</div>
+</main><footer>© 2026 SignVault · <a href="../privacy.html">Privacy</a> · <a href="../support.html">Support</a></footer>
+<script>
+function joined() {
+  document.querySelector('.cta').innerHTML = '<p class="cta-title">تم تسجيلك</p><p>شكرًا! سنراسلك عند إطلاق SignVault.</p>';
+}
+if (location.search.indexOf('joined=1') !== -1) joined();
+var f = document.querySelector('.wl-form');
+f.addEventListener('submit', function (e) {
+  e.preventDefault();
+  var b = f.querySelector('button'); b.disabled = true; b.textContent = 'جارٍ التسجيل...';
+  var d = new URLSearchParams(new FormData(f));
+  d.append('page', location.pathname); d.append('lang', document.documentElement.lang || 'en');
+  fetch(f.action, { method: 'POST', mode: 'no-cors', body: d }).then(joined, function () { f.submit(); });
+});
+</script>
+</body></html>
