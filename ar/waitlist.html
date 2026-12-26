@@ -58,7 +58,9 @@ f.addEventListener('submit', function (e) {
   e.preventDefault();
   var b = f.querySelector('button'); b.disabled = true; b.textContent = 'جارٍ التسجيل...';
   var d = new URLSearchParams(new FormData(f));
-  d.append('page', location.pathname); d.append('lang', document.documentElement.lang || 'en');
+  var r = ''; try { r = document.referrer ? new URL(document.referrer).hostname : ''; } catch (x) {}
+  var src = new URLSearchParams(location.search).get('src') || '';
+  d.append('page', location.pathname + (src ? ' src=' + src : '') + (r ? ' ref=' + r : '')); d.append('src', src); d.append('ref', r); d.append('lang', document.documentElement.lang || 'en');
   fetch(f.action, { method: 'POST', mode: 'no-cors', body: d }).then(joined, function () { f.submit(); });
 });
 </script>
