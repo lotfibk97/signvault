@@ -39,3 +39,6 @@ main h1.h2{font-size:1.25rem;margin-top:0}
 .article table{width:100%;border-collapse:collapse;margin:1em 0;font-size:.95em}
 .article th,.article td{border:1px solid rgba(127,127,127,.3);padding:.5em .6em;text-align:left;vertical-align:top}
 .article th{background:rgba(127,127,127,.1)}
+.shots{display:flex;gap:14px;justify-content:center;margin:22px 0}.shots img{width:calc(50% - 7px);max-width:230px;height:auto;border-radius:22px;border:1px solid rgba(127,127,127,.35)}
+nav a{display:inline-block}
+@media (prefers-color-scheme:dark){main a:not(.btn){color:#9db2ff}}
